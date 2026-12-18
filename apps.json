@@ -33,5 +33,17 @@
     "size": "2,56 MB",
     "featured": false,
     "package": "com.nigerpay.app"
+  },
+  {
+    "name": "Kalkuleta",
+    "description": "Calculatrice scientifique lissafin kudi da kadarori ko wasu kayayyaki",
+    "version": "1.0.6",
+    "icon": "",
+    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-kalkuleta-v1-0-6/kalkuleta-1-0-6.apk",
+    "category": "Wasu",
+    "developer": "DN Lab",
+    "size": "3,01 MB",
+    "featured": false,
+    "package": "com.dnlab.kalkuleta"
   }
 ]
