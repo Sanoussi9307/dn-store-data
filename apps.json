@@ -36,10 +36,10 @@
   },
   {
     "name": "Kalkuleta",
-    "description": "Calculatrice scientifique lissafin kudi da kadarori ko wasu kayayyaki",
-    "version": "1.0.6",
+    "description": "App din lissafin kudi da kadarori ko wasu kayayyaki daban",
+    "version": "1.0.7",
     "icon": "",
-    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-kalkuleta-v1-0-6/kalkuleta-1-0-6.apk",
+    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-kalkuleta-v1-0-7/kalkuleta-1-0-7.apk",
     "category": "Wasu",
     "developer": "DN Lab",
     "size": "3,01 MB",
