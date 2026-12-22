@@ -45,5 +45,17 @@
     "size": "3,01 MB",
     "featured": false,
     "package": "com.dnlab.kalkuleta"
+  },
+  {
+    "name": "Biyan-store",
+    "description": "Biyan-store wallet na biyan kuɗin kasuwanci online ko cash",
+    "version": "1.0.0",
+    "icon": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-ud709c39cc7-abiyanstore-v1-0-0/biyan-store-1-0-0-icon.png",
+    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-ud709c39cc7-abiyanstore-v1-0-0/biyan-store-1-0-0.apk",
+    "category": "Wasu",
+    "developer": "DN Lab",
+    "size": "2,96 MB",
+    "featured": false,
+    "package": "com.dnlab.ud709c39cc7.abiyanstore"
   }
 ]
