@@ -22,16 +22,5 @@
     "size": "3,01 MB",
     "featured": false,
     "package": "com.dnlab.kalkuleta"
-  },
-  {
-    "name": "DN AI",
-    "description": "Mataimaki mai magana da Hausa ta Nijar. Yi hira, aika hoto ko fayil, rubuta code, yi magana da DN AI, ka saurari amsa.",
-    "version": "1.0.6",
-    "icon": "https://raw.githubusercontent.com/Sanoussi9307/dn-store-data/main/dn-ai.png",
-    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/dn-ai-v5/app-release.apk",
-    "category": "Kayan aiki",
-    "developer": "DNLab",
-    "size": "52,72 MB",
-    "featured": true
   }
 ]
