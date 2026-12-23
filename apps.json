@@ -23,18 +23,6 @@
     "package": "com.dnlab.dn_store_data"
   },
   {
-    "name": "Nigerpay",
-    "description": "Asusun ajiyar kuɗi da turawa cikin sauƙi Bude asusun ka da email ɗin ka ka gwada zuba kuɗi da cirewa",
-    "version": "1.0.0.0",
-    "icon": "",
-    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-nigerpay-app-v1-0-0-0/nigerpay-1-0-0-0.apk",
-    "category": "Wasu",
-    "developer": "DNLab",
-    "size": "2,56 MB",
-    "featured": false,
-    "package": "com.nigerpay.app"
-  },
-  {
     "name": "Kalkuleta",
     "description": "App din lissafin kudi da kadarori ko wasu kayayyaki daban",
     "version": "1.0.7",
