@@ -57,5 +57,17 @@
     "size": "2,98 MB",
     "featured": false,
     "package": "com.dnlab.ud709c39cc7.akalkuleta"
+  },
+  {
+    "name": "Calc scientifique",
+    "description": "Lissafin kimiyya kuɗi ko kadara",
+    "version": "1.0.0",
+    "icon": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-ud709c39cc7-acalcscientifique-v1-0-0/calc-scientifique-1-0-0-icon.png",
+    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-ud709c39cc7-acalcscientifique-v1-0-0/calc-scientifique-1-0-0.apk",
+    "category": "Wasu",
+    "developer": "DN Lab",
+    "size": "2,99 MB",
+    "featured": false,
+    "package": "com.dnlab.ud709c39cc7.acalcscientifique"
   }
 ]
