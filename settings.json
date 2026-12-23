@@ -1,9 +1,9 @@
 {
   "storeName": "",
   "announcement": "",
-  "allowRegistration": false,
-  "allowBuilds": false,
-  "dailyLimit": 0,
+  "allowRegistration": true,
+  "allowBuilds": true,
+  "dailyLimit": 10,
   "priceAI": 0,
   "priceBuild": 0,
   "priceApk": 1000,
