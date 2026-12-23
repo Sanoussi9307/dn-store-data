@@ -1,16 +1,5 @@
 [
   {
-    "name": "DN AI",
-    "description": "Mataimaki mai magana da Hausa ta Nijar. Yi hira, aika hoto ko fayil, rubuta code, yi magana da DN AI, ka saurari amsa.",
-    "version": "1.0.6",
-    "icon": "https://raw.githubusercontent.com/Sanoussi9307/dn-store-data/main/dn-ai.png",
-    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/dn-ai-v5/app-release.apk",
-    "category": "Kayan aiki",
-    "developer": "DNLab",
-    "size": "52,72 MB",
-    "featured": true
-  },
-  {
     "name": "DN STORE DATA",
     "description": "App na masu developer. Ku tura APK ɗin app ɗinku don a duba a saka shi a DN STORE",
     "version": "1.0.12",
