@@ -57,5 +57,17 @@
     "developer": "DNLab",
     "size": "52,72 MB",
     "featured": true
+  },
+  {
+    "name": "Kalkuleta",
+    "description": "App din lissafin kudi da kadarori ko wasu kayayyaki daban",
+    "version": "1.0.7",
+    "icon": "",
+    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-kalkuleta-v1-0-7/kalkuleta-1-0-7.apk",
+    "category": "Wasu",
+    "developer": "DN Lab",
+    "size": "3,01 MB",
+    "featured": false,
+    "package": "com.dnlab.kalkuleta"
   }
 ]
