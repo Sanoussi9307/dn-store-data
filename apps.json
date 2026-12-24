@@ -85,12 +85,12 @@
   {
     "name": "Alqurani mai girma",
     "description": "Alqur'ani mai girma rubutun Larabci da fassara Hausa",
-    "version": "1.0.1",
-    "icon": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-ud709c39cc7-aalquranimaigirma-v1-0-1-496684854/alqurani-mai-girma-1-0-1-icon.png",
-    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-ud709c39cc7-aalquranimaigirma-v1-0-1-496684854/alqurani-mai-girma-1-0-1.apk",
-    "category": "Addini",
+    "version": "1.0.2",
+    "icon": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-ud709c39cc7-aalquranimaigirma-v1-0-2-496708820/alqurani-mai-girma-1-0-2-icon.png",
+    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-ud709c39cc7-aalquranimaigirma-v1-0-2-496708820/alqurani-mai-girma-1-0-2.apk",
+    "category": "Wasu",
     "developer": "DN Lab",
-    "size": "2,99 MB",
+    "size": "3,18 MB",
     "featured": false,
     "package": "com.dnlab.ud709c39cc7.aalquranimaigirma"
   }
