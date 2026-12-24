@@ -49,7 +49,7 @@
   },
   {
     "name": "DN AI",
-    "description": "Mataimaki mai magana da Hausa ta Nijar. Yi hira, aika hoto ko fayil, rubuta code, yi magana da DN AI, ka saurari amsa.",
+    "description": "Mataimaki mai magana da Hausa ta Nijar. Yi hira, aika hoto ko fayil, rubuta code, ko gina manhajoji, yi magana da DN AI, ka saurari amsa.",
     "version": "1.0.3",
     "icon": "https://raw.githubusercontent.com/Sanoussi9307/dn-store-data/main/dn-ai.png",
     "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/dn-ai-v6/app-release.apk",
