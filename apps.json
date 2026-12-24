@@ -81,5 +81,17 @@
     "size": "2,56 MB",
     "featured": false,
     "package": "com.nigerpay.app"
+  },
+  {
+    "name": "Alqurani mai girma",
+    "description": "Alqur'ani mai girma rubutun Larabci da fassara Hausa",
+    "version": "1.0.1",
+    "icon": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-ud709c39cc7-aalquranimaigirma-v1-0-1-496684854/alqurani-mai-girma-1-0-1-icon.png",
+    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-ud709c39cc7-aalquranimaigirma-v1-0-1-496684854/alqurani-mai-girma-1-0-1.apk",
+    "category": "Addini",
+    "developer": "DN Lab",
+    "size": "2,99 MB",
+    "featured": false,
+    "package": "com.dnlab.ud709c39cc7.aalquranimaigirma"
   }
 ]
