@@ -49,14 +49,15 @@
   },
   {
     "name": "DN AI",
-    "description": "Mataimaki mai magana da Hausa ta Nijar. Yi hira, aika hoto ko fayil, rubuta code, ko gina manhajoji, yi magana da DN AI, ka saurari amsa.",
-    "version": "1.0.3",
+    "description": "Mataimaki mai magana da hausar Nijar. Yi hira, aika hoto ko fayil, rubuta code, ko gina manhajoji, kai tsaye yi magana da DN AI, ka saurari amsa.",
+    "version": "1.0.0.4",
     "icon": "https://raw.githubusercontent.com/Sanoussi9307/dn-store-data/main/dn-ai.png",
-    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/dn-ai-v5/app-release.apk",
+    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnai-app-v1-0-0-4-496736697/dn-ai-1-0-0-4.apk",
     "category": "Kayan aiki",
     "developer": "DNLab",
-    "size": "52,74 MB",
-    "featured": true
+    "size": "50,28 MB",
+    "featured": true,
+    "package": "com.dnai.app"
   },
   {
     "name": "Kalkuleta",
