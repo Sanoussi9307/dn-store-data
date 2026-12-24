@@ -3,7 +3,7 @@
   "announcement": "",
   "allowRegistration": true,
   "allowBuilds": true,
-  "dailyLimit": 10,
+  "dailyLimit": 30,
   "priceAI": 0,
   "priceBuild": 0,
   "priceApk": 1000,
