@@ -73,10 +73,10 @@
   },
   {
     "name": "Nigerpay",
-    "description": "Asusun kuɗn cfa, cif, Niger tura kuɗi cire kuɗi daga mobile money wallets na cikin gida biyan kudin kiran salula",
-    "version": "1.0.01",
+    "description": "tura kuɗi cire kuɗin CFA daga mobile money wallets na cikin gida Niger",
+    "version": "10.02",
     "icon": "",
-    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-nigerpay-app-v1-0-01-496742681/nigerpay-1-0-01.apk",
+    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-nigerpay-app-v10-02-496752614/nigerpay-10-02.apk",
     "category": "Kayan aiki",
     "developer": "DNLab",
     "size": "2,56 MB",
