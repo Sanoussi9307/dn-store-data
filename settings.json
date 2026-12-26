@@ -1,13 +1,13 @@
 {
   "storeName": "",
   "announcement": "",
-  "allowRegistration": true,
-  "allowBuilds": true,
-  "dailyLimit": 30,
+  "allowRegistration": false,
+  "allowBuilds": false,
+  "dailyLimit": 0,
   "priceAI": 0,
-  "priceBuild": 0,
-  "priceApk": 1000,
-  "priceAab": 1000,
-  "pricePublish": 1000,
+  "priceBuild": 500,
+  "priceApk": 500,
+  "priceAab": 500,
+  "pricePublish": 500,
   "payTo": "Souleymane sanoussi 98743645"
 }
