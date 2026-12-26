@@ -14,12 +14,12 @@
   {
     "name": "Biyan-store",
     "description": "Biyan-store wallet na biyan kuɗin kasuwanci online ko cash",
-    "version": "1.0.3",
-    "icon": "https://raw.githubusercontent.com/Sanoussi9307/dn-store-data/main/icons/com-dnlab-ud709c39cc7-abiyanstore.png?v=1798314818099",
-    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-ud709c39cc7-abiyanstore-v1-0-3-498788121/biyan-store-1-0-3.apk",
+    "version": "1.0.4",
+    "icon": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-ud709c39cc7-abiyanstore-v1-0-4-498810749/biyan-store-1-0-4-icon.png",
+    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnlab-ud709c39cc7-abiyanstore-v1-0-4-498810749/biyan-store-1-0-4.apk",
     "category": "Finance",
     "developer": "DN Lab",
-    "size": "2,96 MB",
+    "size": "3,10 MB",
     "featured": false,
     "package": "com.dnlab.ud709c39cc7.abiyanstore"
   },
