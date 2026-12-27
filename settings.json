@@ -5,9 +5,9 @@
   "allowBuilds": true,
   "dailyLimit": 30,
   "priceAI": 0,
-  "priceBuild": 500,
-  "priceApk": 500,
-  "priceAab": 500,
-  "pricePublish": 500,
-  "payTo": "Souleymane sanoussi 98743645"
+  "priceBuild": 0,
+  "priceApk": 0,
+  "priceAab": 0,
+  "pricePublish": 0,
+  "payTo": ""
 }
