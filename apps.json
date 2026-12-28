@@ -87,7 +87,7 @@
     "name": "DN STORE",
     "description": "Kasuwar apps mai zaman kansa ta DN",
     "version": "1.0.0.2",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/Sanoussi9307/dn-store-data/main/icons/com-dnstore-app.png?v=1798424758082",
     "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnstore-app-v1-0-0-2-500248534/dn-store-1-0-0-2.apk",
     "category": "Kayan aiki",
     "developer": "DNLAB",
