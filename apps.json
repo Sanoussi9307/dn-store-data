@@ -82,5 +82,17 @@
     "size": "3,18 MB",
     "featured": false,
     "package": "com.dnlab.ud709c39cc7.aalquranimaigirma"
+  },
+  {
+    "name": "DN STORE",
+    "description": "Kasuwar apps mai zaman kansa, ta DN",
+    "version": "1.0.0.1",
+    "icon": "",
+    "apk": "https://github.com/Sanoussi9307/dn-store-data/releases/download/com-dnstore-app-v1-0-0-1-500195528/dn-store-1-0-0-1.apk",
+    "category": "Kayan aiki",
+    "developer": "DNLAB",
+    "size": "48,79 MB",
+    "featured": false,
+    "package": "com.dnstore.app"
   }
 ]
