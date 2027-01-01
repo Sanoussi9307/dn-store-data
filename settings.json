@@ -9,5 +9,16 @@
   "priceApk": 0,
   "priceAab": 0,
   "pricePublish": 0,
-  "payTo": ""
+  "payTo": "",
+  "wallets": [
+    {
+      "id": "57021e66",
+      "country": "NE",
+      "method": "Mynita",
+      "number": "98743645",
+      "name": "Souleymane",
+      "rate": 1,
+      "on": true
+    }
+  ]
 }
